@@ -26,6 +26,8 @@ class time{
       System.out.println("The time now is "+t.HourNow()+":"+t.MinuteNow());
 }
 }
+
+
 A vantagem de trabalhar desta forma é que podemos modificar especificamente os métodos em cada classe. 
 Ou seja, podemos adicionar uma validação para verificar se o tempo foi digitado corretamente, por exemplo, 
 verificar se a hora é maior que zero. 
