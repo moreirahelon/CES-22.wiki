@@ -1,1 +1,1 @@
-inicio
+Calculadora que trata as exceções como uma entrada de número errada.
