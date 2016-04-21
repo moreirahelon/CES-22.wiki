@@ -1,0 +1,1 @@
+Aqui será o espaço para a resolução comentadas do Exercício de CES - 22.
