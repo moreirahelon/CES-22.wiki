@@ -1,0 +1,1 @@
+problema do produtor e consumidor com vários consumidores concorrentes
